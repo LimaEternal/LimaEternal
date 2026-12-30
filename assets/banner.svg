@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" fill="none" role="img" aria-label="Lima Eternal — Python, Rust, AI agents, Windows automation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#070b18"/>
+      <stop offset="0.55" stop-color="#0e1328"/>
+      <stop offset="1" stop-color="#111a33"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(130 10) rotate(25) scale(430 330)">
+      <stop stop-color="#8b5cf6" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1150 300) rotate(-35) scale(390 310)">
+      <stop stop-color="#22d3ee" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="70" y1="110" x2="640" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f5f3ff"/>
+      <stop offset="0.45" stop-color="#c4b5fd"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8b5cf6" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#8b5cf6" stop-opacity="0.9"/>
+      <stop offset="0.75" stop-color="#22d3ee" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="76" x2="0" y2="188" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" stroke="#e2e8f0" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <clipPath id="termClip">
+      <rect x="790" y="52" width="430" height="196" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1280" height="300" fill="url(#bg)"/>
+  <rect width="1280" height="300" fill="url(#grid)"/>
+  <rect width="1280" height="300" fill="url(#glow1)"/>
+  <rect width="1280" height="300" fill="url(#glow2)"/>
+  <rect x="0" y="0" width="1280" height="2" fill="url(#edge)"/>
+  <rect x="0" y="298" width="1280" height="2" fill="url(#edge)" opacity="0.65"/>
+
+  <!-- faint glitch bars -->
+  <rect x="0" y="228" width="740" height="1" fill="#8b5cf6" opacity="0.16"/>
+  <rect x="120" y="236" width="260" height="1" fill="#22d3ee" opacity="0.14"/>
+  <rect x="560" y="86" width="120" height="1" fill="#c4b5fd" opacity="0.14"/>
+
+  <!-- left copy -->
+  <rect x="56" y="76" width="4" height="112" rx="2" fill="url(#accent)"/>
+  <text x="78" y="84" fill="#67e8f9" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2.2">// NIGHT SHIFT · ONLINE</text>
+  <text x="72" y="158" fill="url(#name)" font-family="'Segoe UI', Arial, sans-serif" font-size="78" font-weight="800" letter-spacing="0.5">LIMA ETERNAL</text>
+  <text x="78" y="192" fill="#94a3b8" font-family="Consolas, 'Courier New', monospace" font-size="15">@LimaEternal · Python / Rust / AI-агенты / Windows-автоматизация</text>
+  <text x="78" y="222" fill="#cbd5e1" font-family="'Segoe UI', Arial, sans-serif" font-size="16">Пишу код, который берёт рутину на себя.</text>
+
+  <!-- terminal window -->
+  <g filter="url(#soft)" opacity="0.55">
+    <rect x="806" y="68" width="400" height="168" rx="14" fill="#7c3aed"/>
+  </g>
+  <rect x="790" y="52" width="430" height="196" rx="14" fill="#0a0f1f" fill-opacity="0.94"/>
+  <g clip-path="url(#termClip)">
+    <rect x="790" y="52" width="430" height="30" fill="#1e293b" fill-opacity="0.85"/>
+    <rect x="790" y="82" width="430" height="1" fill="#334155" opacity="0.7"/>
+  </g>
+  <rect x="790" y="52" width="430" height="196" rx="14" stroke="#334155" stroke-opacity="0.85"/>
+  <circle cx="812" cy="67" r="5" fill="#fb7185"/>
+  <circle cx="831" cy="67" r="5" fill="#fbbf24"/>
+  <circle cx="850" cy="67" r="5" fill="#34d399"/>
+  <text x="1202" y="71" text-anchor="end" fill="#64748b" font-family="Consolas, 'Courier New', monospace" font-size="11">bash — night</text>
+
+  <text x="812" y="106" fill="#67e8f9" font-family="Consolas, 'Courier New', monospace" font-size="14">$ whoami</text>
+  <text x="812" y="126" fill="#e2e8f0" font-family="Consolas, 'Courier New', monospace" font-size="14">lima</text>
+  <text x="812" y="152" fill="#67e8f9" font-family="Consolas, 'Courier New', monospace" font-size="14">$ cat stack.txt</text>
+  <text x="812" y="172" fill="#c4b5fd" font-family="Consolas, 'Courier New', monospace" font-size="14">Python · Rust · C# · Windows · Linux</text>
+  <text x="812" y="198" fill="#67e8f9" font-family="Consolas, 'Courier New', monospace" font-size="14">$ ./night_shift.sh</text>
+  <text x="812" y="218" fill="#86efac" font-family="Consolas, 'Courier New', monospace" font-size="14">[ok] связь есть</text>
+  <rect x="944" y="205" width="9" height="15" fill="#c4b5fd" opacity="0.9"/>
+
+  <!-- little status lights -->
+  <circle cx="730" cy="42" r="2.5" fill="#67e8f9" opacity="0.65"/>
+  <circle cx="748" cy="52" r="1.8" fill="#c4b5fd" opacity="0.55"/>
+  <circle cx="717" cy="56" r="1.5" fill="#c4b5fd" opacity="0.4"/>
+</svg>
